@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bebas+Neue&display=swap');
+
+
+.card{
+    width: 400px;
+}
+
+.card_main_image {
+    width: 100%;
+}
+
+.card_name {
+    font-family: "Alfa Slab One", serif;
+    font-size: 40px;
+}
+
+.card_content {
+    font-size: 22px;
+}
+
+.card_score_image {
+   width: 100px;
+   vertical-align: middle;
+}
+
+.card_score_number {
+    font-size: 27px;
+
+}
+
+.card_score{
+    text-align: left;
+}
+
+.card_price {
+    font-weight: bold;
+    font-size: 33px;
+}
+
+.card_button {
+    width: 100%;
+    height: 44px;
+    background: black;
+    color: rgb(212, 173, 1);
+    font-size: 25px;
+    border-radius: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:25px;
+    margin-top: 10px;
+}
+.title{
+    text-align: center;
+    color: rgb(255, 196, 0);
+  
+}
+.content{
+    font-size: 100%;
+        text-align: center;
+}
+.picture{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
